@@ -1,0 +1,35 @@
+exit
+db.users.find().pretty()
+db.users.find(kevint).pretty()
+db.users.find().pretty()
+db.getClient()
+db.getUsers()
+use mydb;
+exit
+db.getUsers()
+use mydb
+db.getUsers()
+use admin
+db.getUsers()
+use mydb
+exit
+db.users.find().pretty()
+use mydb;
+exit
+db.getUsers()
+})
+  roles: [ { role: "readWrite", db: "mydb" } ]
+  pwd: "app123",
+  user: "appuser",
+db.getUsers()
+use mydb
+db.getUsers()
+use admin
+db.getUsers()
+});
+  ]
+    { role: "readWrite", db: "mydb" }
+  roles: [
+  pwd: "app123",
+  user: "appuser",
+use mydb;

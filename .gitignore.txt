@@ -1,0 +1,33 @@
+# Android
+*.apk
+*.ap_
+*.aab
+*.jar
+*.keystore
+**/build/
+**/local.properties
+**/.gradle/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+
+# Backend
+node_modules/
+.env
+*.log
+dist/
+build/
+*.tar.gz
+*.zip
+
+# Database
+*.db
+*.sqlite
+*.dump
+
+# General
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
